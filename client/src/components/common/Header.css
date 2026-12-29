@@ -1,0 +1,134 @@
+.av-header {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--av-border);
+  height: var(--header-height);
+}
+
+.av-header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.av-nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.av-nav-link {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--av-text-secondary);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition), background-color var(--transition);
+  white-space: nowrap;
+}
+
+.av-nav-link:hover {
+  color: var(--av-primary);
+  background: var(--av-primary-soft);
+}
+
+.av-nav-link.active {
+  color: var(--av-primary);
+  font-weight: 600;
+  background: var(--av-primary-soft);
+}
+
+.av-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.av-admin-link {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--av-text-muted);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition), background-color var(--transition);
+  white-space: nowrap;
+}
+
+.av-admin-link:hover {
+  color: var(--av-primary);
+  background: var(--av-bg-muted);
+}
+
+.av-mobile-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--av-border);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  color: var(--av-text);
+  cursor: pointer;
+}
+
+.av-mobile-drawer {
+  display: none;
+}
+
+@media (max-width: 1080px) {
+  .av-nav-desktop,
+  .av-header-actions {
+    display: none;
+  }
+
+  .av-mobile-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .av-mobile-drawer {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--av-white);
+    padding: 20px;
+    gap: 8px;
+    overflow-y: auto;
+    z-index: 899;
+    border-top: 1px solid var(--av-border);
+  }
+
+  .av-mobile-link {
+    padding: 12px 14px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--av-text);
+    border-radius: var(--radius-sm);
+  }
+
+  .av-mobile-link.active {
+    background: var(--av-primary-soft);
+    color: var(--av-primary);
+    font-weight: 600;
+  }
+
+  .av-mobile-divider {
+    height: 1px;
+    background: var(--av-border);
+    margin: 12px 0;
+  }
+
+  .av-mobile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,72 @@
+.av-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.av-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--av-text);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.av-required {
+  color: var(--av-danger);
+}
+
+.av-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.av-input-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--av-text-muted);
+  display: inline-flex;
+  pointer-events: none;
+}
+
+.av-input {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 0.95rem;
+  color: var(--av-text);
+  background-color: var(--av-white);
+  border: 1px solid var(--av-border-strong);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  outline: none;
+}
+
+.av-input.has-icon {
+  padding-left: 38px;
+}
+
+.av-input:focus {
+  border-color: var(--av-primary);
+  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+}
+
+.av-input.has-error {
+  border-color: var(--av-danger);
+}
+
+.av-input.has-error:focus {
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12);
+}
+
+.av-input-hint {
+  font-size: 0.8rem;
+  color: var(--av-text-muted);
+}
+
+.av-input-error {
+  font-size: 0.8rem;
+  color: var(--av-danger);
+  font-weight: 500;
+}

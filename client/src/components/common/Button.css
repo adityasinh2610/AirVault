@@ -1,0 +1,83 @@
+.av-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+  text-decoration: none;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.av-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.av-btn-sm {
+  padding: 8px 14px;
+  font-size: 0.85rem;
+}
+
+.av-btn-md {
+  padding: 11px 20px;
+  font-size: 0.9375rem;
+}
+
+.av-btn-lg {
+  padding: 14px 26px;
+  font-size: 1rem;
+}
+
+.av-btn-primary {
+  background-color: var(--av-primary);
+  color: var(--av-white);
+  box-shadow: var(--shadow-xs);
+}
+
+.av-btn-primary:hover:not(:disabled) {
+  background-color: var(--av-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.av-btn-secondary {
+  background-color: var(--av-white);
+  color: var(--av-text);
+  border-color: var(--av-border-strong);
+}
+
+.av-btn-secondary:hover:not(:disabled) {
+  background-color: var(--av-bg-subtle);
+  border-color: var(--av-primary);
+  color: var(--av-primary);
+}
+
+.av-btn-outline-light {
+  background-color: transparent;
+  color: var(--av-white);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.av-btn-outline-light:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: var(--av-white);
+}
+
+.av-btn-ghost {
+  background-color: transparent;
+  color: var(--av-text-secondary);
+}
+
+.av-btn-ghost:hover:not(:disabled) {
+  background-color: var(--av-bg-muted);
+  color: var(--av-text);
+}
+
+.av-btn-full {
+  width: 100%;
+}

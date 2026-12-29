@@ -1,0 +1,14 @@
+{
+  "name": "airvault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AirVault — Advanced Air Parts Pty Ltd B2B HVAC Distribution Platform (Week 1)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "start:server": "npm start --prefix server",
+    "build:client": "npm run build --prefix client",
+    "seed:admin": "npm run seed:admin --prefix server"
+  }
+}

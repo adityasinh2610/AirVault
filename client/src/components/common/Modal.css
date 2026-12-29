@@ -1,0 +1,65 @@
+.av-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.av-modal {
+  background: var(--av-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid var(--av-border);
+}
+
+.av-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--av-border);
+}
+
+.av-modal-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.av-modal-close {
+  background: transparent;
+  border: none;
+  color: var(--av-text-muted);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.av-modal-close:hover {
+  background: var(--av-bg-muted);
+  color: var(--av-text);
+}
+
+.av-modal-body {
+  padding: 22px;
+}
+
+.av-modal-footer {
+  padding: 14px 22px;
+  border-top: 1px solid var(--av-border);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  background: var(--av-bg-subtle);
+}
